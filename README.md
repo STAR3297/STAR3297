@@ -13,5 +13,5 @@ B.Tech Computer Science graduate (ACE Engineering College, CGPA 8.03) building e
 
 ### Featured AI & Full-Stack Projects
 1. **[Farm Connect (`Empowering-farmers-with-ai`)](https://github.com/STAR3297/Empowering-farmers-with-ai):** Direct farmer-to-buyer MERN marketplace featuring a multimodal Groq AI chatbot (crop photo diagnostics + multilingual voice Q&A grounded in farmer crop history).
-2. **[Real-Time Feedback Analysis System (`FAB`)](https://github.com/STAR3297/FAB):** Dynamic customer feedback ingestion and live sentiment/trend analytics platform powered by Node.js, Express, MongoDB, and Groq LLM inference.
-3. **[Industrial Buying & Inventory Platform (`IMS`)](https://github.com/STAR3297/IMS):** Full-stack procurement and inventory management application with authentication, product listings, and order tracking.
+2. **[Real-Time Feedback Analysis System (`FAB`)](https://github.com/STAR3297/FAB):** Live customer feedback ingestion and hybrid VADER + Groq LLM sentiment/trend analytics platform built with Python (Flask), React 19, and Chart.js.
+3. **[Barcode POS & Inventory Management System (`IMS`)](https://github.com/STAR3297/IMS):** Full-stack retail inventory and point-of-sale system featuring webcam/USB barcode scanning, automated profit tracking, low-stock alerts, and Excel reporting (React, Express, SQLite).
