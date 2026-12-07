@@ -1,16 +1,17 @@
-## Hi there 👋
+### Hi, I'm Sathwik Kumar Veerala 👋
+**Full Stack Developer | Generative AI & LLM Applications (MERN + Python + Groq)**
 
-<!--
-**STAR3297/STAR3297** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech Computer Science graduate (ACE Engineering College, CGPA 8.03) building end-to-end Generative AI applications—from multimodal voice/vision assistants and real-time LLM sentiment pipelines to RAG and multi-agent systems.
 
-Here are some ideas to get you started:
+- 🔭 **Currently Building:** Groq LLM Sentiment Engine upgrade for my Feedback Analysis System, a Hybrid RAG Document Matcher (`FastAPI + ChromaDB + Groq`), and a LangGraph Multi-Agent Interview Assistant
+- 🤖 **Generative AI & ML:** Large Language Models (Groq / Llama 3.3), Multimodal AI (Image + Multilingual Voice), RAG, LangGraph, NLP, Prompt Engineering, Responsible AI
+- 💻 **Full-Stack & Backend:** Python, FastAPI, JavaScript, Node.js, Express.js, React.js, MongoDB, REST APIs, Git
+- 🎓 **Certifications:** Microsoft & LinkedIn Career Essentials in Generative AI | Cisco Certified (Python Essentials, Cybersecurity, Networking)
+- 📫 **Connect:** [LinkedIn](https://www.linkedin.com/in/sathwik-kumar-3473a8301) | `vsathwikkumar29@gmail.com`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Featured AI & Full-Stack Projects
+1. **[Farm Connect (`Empowering-farmers-with-ai`)](https://github.com/STAR3297/Empowering-farmers-with-ai):** Direct farmer-to-buyer MERN marketplace featuring a multimodal Groq AI chatbot (crop photo diagnostics + multilingual voice Q&A grounded in farmer crop history).
+2. **[Real-Time Feedback Analysis System (`FAB`)](https://github.com/STAR3297/FAB):** Dynamic customer feedback ingestion and live sentiment/trend analytics platform powered by Node.js, Express, MongoDB, and Groq LLM inference.
+3. **[Industrial Buying & Inventory Platform (`IMS`)](https://github.com/STAR3297/IMS):** Full-stack procurement and inventory management application with authentication, product listings, and order tracking.
