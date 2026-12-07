@@ -8,7 +8,7 @@ B.Tech Computer Science graduate (ACE Engineering College, CGPA 8.03) building e
 - 🧠 **Generative AI & ML:** Large Language Models (Groq / Llama 3.3 / GPT-OSS-120B), Multimodal AI (Image + Multilingual Voice), Hybrid RAG, LangGraph, VADER NLP, Prompt Engineering, Responsible AI
 - 💻 **Full-Stack & Backend:** Python (FastAPI, Flask, Streamlit), JavaScript, Node.js, Express.js, React.js, MongoDB, SQLite, REST APIs, Git
 - 🎓 **Certifications:** Microsoft & LinkedIn Career Essentials in Generative AI | Cisco Certified (Python Essentials, Cybersecurity, Networking)
-- 📫 **Connect:** [LinkedIn](https://www.linkedin.com/in/sathwik-kumar-veerala/) | vsathwikkumar29@gmail.com
+- 📫 **Connect:** [LinkedIn](https://linkedin.com/in/sathwik-kumar-3473a8301) | vsathwikkumar29@gmail.com
 
 ---
 
